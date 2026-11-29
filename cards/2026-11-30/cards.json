@@ -1,0 +1,31 @@
+[
+ {
+  "id": "1-mon",
+  "category": "AI + Insurance",
+  "headline": "AI-native brokerages bring in nearly $1M per employee. Traditional: $175K.",
+  "source": "Insurance Business",
+  "theme": "dark"
+ },
+ {
+  "id": "2-wed",
+  "category": "Voice AI",
+  "headline": "Google is making Gemini's assistant free, and it can call businesses",
+  "source": "Inc.",
+  "theme": "dark",
+  "video": true
+ },
+ {
+  "id": "3-fri",
+  "category": "AI + Jobs",
+  "headline": "78% of execs were offered AI training at work. Only 20% of hourly workers were.",
+  "source": "HR Dive",
+  "theme": "dark"
+ },
+ {
+  "id": "4-sun",
+  "category": "AI + Insurance",
+  "headline": "Submission intake is insurance's top transformation headache, IB finds",
+  "source": "Insurance Business",
+  "theme": "dark"
+ }
+]
