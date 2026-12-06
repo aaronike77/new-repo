@@ -1,0 +1,24 @@
+[
+ {
+  "id": "1-tue",
+  "category": "AI + Business",
+  "headline": "Small firms that kept paying for AI saw ~$47K more first-year revenue",
+  "source": "Fortune",
+  "theme": "dark"
+ },
+ {
+  "id": "2-thu",
+  "category": "AI + Insurance",
+  "headline": "Insureon sees more small business buyers arrive already researched by AI",
+  "source": "Insurance Business",
+  "theme": "dark",
+  "video": true
+ },
+ {
+  "id": "3-sat",
+  "category": "AI + Jobs",
+  "headline": "30% of employers say AI will be the top driver of their 2027 hiring",
+  "source": "HR Dive",
+  "theme": "dark"
+ }
+]
