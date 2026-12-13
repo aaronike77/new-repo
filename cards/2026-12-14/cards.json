@@ -1,0 +1,31 @@
+[
+ {
+  "id": "1-mon",
+  "category": "AI + Insurance",
+  "headline": "Agency AI use hits 46%, up from 15% in 2024",
+  "source": "IA Magazine",
+  "theme": "dark"
+ },
+ {
+  "id": "2-wed",
+  "category": "Voice AI",
+  "headline": "Over 1 in 4 jobs Housecall Pro's AI receptionist booked came in after hours",
+  "source": "Fortune",
+  "theme": "dark",
+  "video": true
+ },
+ {
+  "id": "3-fri",
+  "category": "AI + Insurance",
+  "headline": "61% of insured adults lean toward agents who use AI to help, not replace",
+  "source": "Insurance Journal",
+  "theme": "dark"
+ },
+ {
+  "id": "4-sun",
+  "category": "AI + Jobs",
+  "headline": "Employers rank communication first and AI tool skills last for new hires",
+  "source": "Higher Ed Dive",
+  "theme": "dark"
+ }
+]
