@@ -1,0 +1,24 @@
+[
+ {
+  "id": "1-tue",
+  "category": "AI + Insurance",
+  "headline": "About a third of auto insurance shoppers now compare coverage with AI",
+  "source": "Insurance Business",
+  "theme": "dark"
+ },
+ {
+  "id": "2-thu",
+  "category": "AI + Business",
+  "headline": "23% of small businesses using AI increased hiring, vs. 9% of non-users",
+  "source": "U.S. Chamber of Commerce",
+  "theme": "dark",
+  "video": true
+ },
+ {
+  "id": "3-sat",
+  "category": "AI + Insurance",
+  "headline": "Insurance leaders say AI will reward brokers who use it, not replace them",
+  "source": "Insurance Business",
+  "theme": "dark"
+ }
+]
